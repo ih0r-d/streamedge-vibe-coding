@@ -10,10 +10,10 @@ It simulates a real-world video streaming analytics backend — a clone-style pr
 - ✅ Microservice architecture with Kafka event backbone
 - ✅ Reactive programming with RxJava3 / Reactor
 - ✅ Real-time analytics from user view events
-- ✅ PostgreSQL + MongoDB hybrid data model
+- ✅ PostgresSQL + MongoDB hybrid data model
 - ✅ Prometheus + Spring Actuator monitoring
 - ✅ Dockerized services with optional Kubernetes deployment
-- ✅ 🛠 Taskfile runner for easy dev automation
+- ✅ 🛠 Task-file runner for easy dev automation
 
 ---
 
@@ -31,10 +31,10 @@ To run and develop StreamEdge locally, you will need:
 
 ### 🗃 Dependencies (auto via Docker)
 
-- **PostgreSQL 18** — for user-service
+- **PostgresSQL 18** — for user-service
 - **MongoDB 7+** — for video/analytics
 - **Apache Kafka** — for event stream
-- **Prometheus + Grafana** — for monitoring
+- **Opensearch** — for monitoring
 - **Redis (optional)** — for caching
 
 ---
